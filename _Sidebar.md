@@ -1,2 +1,2 @@
 [Features](Features)
-[HXC flow][HXC-Use-Cases)
+[HXC flow](HXC-Use-Cases)
