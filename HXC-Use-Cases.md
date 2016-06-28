@@ -22,6 +22,8 @@ A `POST /api/teacher/` with the `org_id` of the `Org` to join, and a `clone_org_
 # Customer modify Org level Homeworks and Lectures
 As a customer, I want to modify the `default teacher` that was instantiated on Org creation, in order to change the Homeworks and Lectures to something meaningful.
 
+A `PUT /api/homework/` with the `id` of the `Homework` on the `default teacher` accomplishes this.
+
 In the current design, when a new teacher clones the `default teacher`, it inserts a new `CourseHomework` containing the original `homework_id` and the cloned `course_id`. Therefore, any updates to the `default teacher`'s `CourseHomework` or `CourseLecture` will change the new teacher's `CourseHomework` and `CourseLecture`.
 
 The one exception to this is when the new Teacher updates one of his Homeworks or Lectures prior to the Org's `default teacher` being updated. In this case, the update on the new Teacher actually results in the insertion of a new Homework.
